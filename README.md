@@ -1,6 +1,8 @@
 # Conductor Formalization
 
-A Lean 4 formalization of the main theorem of *Counting elliptic curves over $\mathbb Q$ by conductor*. For an elliptic curve $E/\mathbb Q$ with conductor $N_E$, let $[E]$ denote its $\mathbb Q$-isomorphism class. The theorem counts $N(X)=\#\{[E]:N_E<X\}$, giving each class weight one.
+A Lean 4 formalization of the main theorem of *Counting elliptic curves over ℚ by conductor*. For an elliptic curve $E/\mathbb Q$ with conductor $N_E$, let $[E]$ denote its $\mathbb Q$-isomorphism class. The theorem counts # Conductor Formalization
+
+A Lean 4 formalization of the main theorem of *Counting elliptic curves over ℚ by conductor*. For an elliptic curve $E/\mathbb Q$ with conductor $N_E$, let $[E]$ denote its $\mathbb Q$-isomorphism class. The theorem counts N(X)=\#\{[E]:N_E<X\}`$, giving each class weight one.
 
 Paper: [arXiv:2612.24983](https://arxiv.org/abs/2612.24983).
 
